@@ -1,0 +1,9 @@
+{
+  "name": "School Construction Project",
+  "budget": 30000000000,
+  "type": "construction",
+  "requirements": {
+    "capital": 20000000000,
+    "experience": 5
+  }
+}

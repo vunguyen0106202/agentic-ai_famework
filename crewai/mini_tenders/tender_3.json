@@ -1,0 +1,9 @@
+{
+  "name": "Bridge Repair",
+  "budget": 40000000000,
+  "type": "infrastructure",
+  "requirements": {
+    "capital": 30000000000,
+    "experience": 8
+  }
+}

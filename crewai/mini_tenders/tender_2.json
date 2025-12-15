@@ -1,0 +1,9 @@
+{
+  "name": "Highway Project",
+  "budget": 500000000000,
+  "type": "infrastructure",
+  "requirements": {
+    "capital": 200000000000,
+    "experience": 15
+  }
+}
